@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#190d10">
+  <meta name="description" content="Jardim MEL — rosas do deserto e plantas cultivadas com carinho em Sobral, Ceará. Entrega ou retirada.">
+  <title>Jardim MEL — Flores que contam histórias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#190d10;--ink2:#251116;--wine:#9f1d36;--red:#d13b4f;--cream:#fff9f3;--muted:#cbb9b8;--line:#ffffff20;--green:#bbc6a0;--neon:#ff72c6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .topline{height:40px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#7e1730,#c52e58,#7e1730);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#fff;box-shadow:0 2px 18px #ef367633}.banner-msg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;opacity:0;transform:translateY(12px);transition:opacity .55s ease,transform .55s ease;pointer-events:none}.banner-msg.active{opacity:1;transform:translateY(0)}.banner-msg .spark{color:#ffc8e7;font-size:14px}
+    .promo-banner{position:relative;display:flex;align-items:center;justify-content:center;min-height:100px;overflow:hidden;text-align:center;padding:20px 70px;background:radial-gradient(ellipse at 50% 140%,#ff65ad55,transparent 62%),linear-gradient(100deg,#360e1e,#8b1d3c 48%,#3c1025);border-bottom:1px solid #ff8fc266;box-shadow:inset 0 1px #ffffff22,0 8px 32px #e52e6840}.promo-banner:before{content:"";position:absolute;inset:-50% 20%;background:linear-gradient(110deg,transparent 35%,#ffffff13 50%,transparent 65%);transform:translateX(-80%);animation:bannerShine 6s ease-in-out infinite}.promo-slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px 64px;opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s}.promo-slide.active{opacity:1;transform:translateY(0)}.promo-kicker{color:#ffc2df;font-size:10px;font-weight:700;letter-spacing:.23em;text-transform:uppercase}.promo-slide strong{font:600 clamp(17px,2.6vw,25px)/1.2 'Playfair Display',serif;color:#fff}.promo-dots{position:absolute;bottom:9px;display:flex;gap:6px}.promo-dot{width:6px;height:6px;padding:0;border:0;border-radius:50%;background:#ffffff63}.promo-dot.active{width:19px;border-radius:8px;background:#ffa6d8}.promo-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:34px;height:34px;border:1px solid #ffffff58;border-radius:50%;color:#fff;background:#ffffff13;backdrop-filter:blur(8px);cursor:pointer}.promo-arrow:hover{background:#ff70b955;box-shadow:0 0 18px #ff65ad77}.promo-arrow.prev{left:max(16px,calc((100% - 1100px)/2))}.promo-arrow.next{right:max(16px,calc((100% - 1100px)/2))}@keyframes bannerShine{0%,35%{transform:translateX(-80%)}75%,100%{transform:translateX(80%)}}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;font-family:'Playfair Display',serif;font-size:24px}.brand-mark{display:grid;place-items:center;width:39px;height:39px;border:1px solid #dc596a;border-radius:50%;color:#ef7380;font-family:serif;font-size:20px}.brand small{display:block;font:10px 'DM Sans',sans-serif;color:var(--muted);letter-spacing:.17em;text-transform:uppercase;margin-top:2px}.nav{display:flex;gap:30px;align-items:center;font-size:13px;color:#e5d8d5}.nav a:hover{color:#ff8e99}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:3px;background:var(--red);font-weight:700;font-size:13px;transition:.2s}.nav-cta:hover,.btn:hover{background:#ec5367;transform:translateY(-2px)}
+    .hero{position:relative;overflow:hidden;min-height:570px;display:grid;align-items:center;background:radial-gradient(ellipse at 79% 42%,#752637 0,#401923 27%,#241116 53%,#190d10 78%)}.hero:after{content:'✿';position:absolute;font-family:serif;font-size:570px;line-height:1;color:#ffffff09;right:-35px;top:-20px;pointer-events:none}.hero-inner{position:relative;z-index:1;padding:88px 0;max-width:650px}.eyebrow{display:flex;align-items:center;gap:12px;color:#ef8791;letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:700}.eyebrow:before{content:'';width:32px;height:1px;background:#ef8791}.hero h1{font:600 clamp(54px,8vw,92px)/.98 'Playfair Display',serif;letter-spacing:-.045em;margin:25px 0}.hero h1 em{font-weight:500;color:#ed7180}.hero p{font-size:16px;line-height:1.8;color:#dfcece;max-width:450px;margin:0 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{background:transparent;border:1px solid #ffffff55}.btn-outline:hover{border-color:#ff9aa4;background:#ffffff0c}.hero-note{margin-top:47px;display:flex;gap:27px;color:#dac6c4;font-size:12px}.hero-note span{display:flex;align-items:center;gap:8px}.hero-note b{color:var(--green);font-size:15px}
+    .intro{background:var(--cream);color:var(--ink);padding:76px 0}.intro-row{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:70px}.intro h2,.section-head h2{font:600 clamp(38px,5vw,58px)/1.06 'Playfair Display',serif;letter-spacing:-.03em;margin:16px 0}.intro h2 em{color:var(--wine)}.intro p{color:#65575a;line-height:1.8;font-size:15px;max-width:500px}.mini-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{padding:22px 18px;border:1px solid #eadcda;background:#fff;border-radius:4px}.mini span{font-size:21px}.mini strong{display:block;font:600 17px 'Playfair Display',serif;margin:11px 0 5px}.mini small{color:#786b6c;line-height:1.5}
+    .gallery{padding:85px 0 100px;background:linear-gradient(180deg,#1c0e12,#241116)}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{justify-content:center}.section-head h2{margin-bottom:10px}.section-head p{margin:0;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.post{background:#fff;border-radius:7px;overflow:hidden;min-height:360px;color:#222;box-shadow:0 16px 45px #0005}.post blockquote{margin:0!important;min-width:100%!important;width:100%!important;max-width:100%!important;border:0!important;border-radius:0!important;box-shadow:none!important}.post iframe{width:100%!important;min-width:100%!important}.post-link{height:350px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#31131b,#81293a);color:#fff;text-align:center;padding:24px}.post-link .flower{font-size:44px}.post-link strong{font:600 22px 'Playfair Display',serif}.post-link small{color:#e4c9cb}.post-link .open{font-size:12px;border-bottom:1px solid #e78591;padding-bottom:3px;color:#ffb1b8;margin-top:4px}.gallery-foot{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
+    .contact{background:#f8f0e9;color:var(--ink);padding:76px 0}.contact-box{display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font:600 clamp(36px,5vw,55px)/1.04 'Playfair Display',serif;margin:13px 0}.contact p{color:#67585a;line-height:1.7;margin:0}.contact-actions{display:flex;flex-direction:column;gap:10px;min-width:228px}.contact-actions .btn{padding:16px}.wa{background:#256c50}.wa:hover{background:#2e8963}.contact-label{font-size:11px;letter-spacing:.2em;color:var(--wine);text-transform:uppercase;font-weight:700}
+    /* Liquid glass + rosa neon para os atalhos de contato */
+    .glass-btn,.nav-cta.glass-btn{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(125deg,#ffffff20,#ffffff08 48%,#ff72c622)!important;border:1px solid #ff91d8!important;border-radius:999px;backdrop-filter:blur(16px) saturate(170%);-webkit-backdrop-filter:blur(16px) saturate(170%);box-shadow:0 0 8px #ff45b8aa,0 0 23px #ff45b855,inset 0 1px 1px #ffffffa8,inset 0 -8px 18px #ff45b81c;text-shadow:0 1px 8px #0009}
+    .glass-btn:before{content:"";position:absolute;z-index:-1;inset:1px 1px 52%;border-radius:inherit;background:linear-gradient(180deg,#ffffff40,#ffffff00);pointer-events:none}.glass-btn:after{content:"";position:absolute;z-index:-1;inset:-2px;border-radius:inherit;background:linear-gradient(115deg,transparent 18%,#ffffff30 35%,transparent 50%);transform:translateX(-115%);transition:transform .65s ease;pointer-events:none}.glass-btn:hover{transform:translateY(-3px) scale(1.025);background:linear-gradient(125deg,#ffffff33,#ffffff0d 48%,#ff72c644)!important;box-shadow:0 0 12px #ff45b8dd,0 0 34px #ff45b877,inset 0 1px 1px #fff;filter:brightness(1.12)}.glass-btn:hover:after{transform:translateX(115%)}.glass-btn:focus-visible{outline:2px solid #fff;outline-offset:4px}
+    .contact .glass-btn{color:#fff;background:linear-gradient(125deg,#27151fdd,#381626cc 55%,#761e48aa)!important}.contact .glass-btn.wa{background:linear-gradient(125deg,#171b19ed,#22261fcc 55%,#601c42bb)!important}.contact .glass-btn:hover{background:linear-gradient(125deg,#4a1b37ef,#631d45dd 55%,#a62766cc)!important}
+    .hero-actions .glass-btn{padding:15px 23px}.nav .glass-btn{padding:12px 18px}.contact-actions .glass-btn{padding:17px 22px}
+    .hero{background:radial-gradient(ellipse at 82% 38%,#a5294d 0,#501c30 25%,#28131d 52%,#190d10 78%)}.hero:after{color:#ff9abc12;text-shadow:0 0 80px #ff427733}.brand-mark{box-shadow:0 0 20px #ff5ca433, inset 0 0 14px #ff5ca422}.intro{position:relative}.mini{border-radius:12px;box-shadow:0 8px 25px #411d1a0a;transition:transform .25s,box-shadow .25s}.mini:hover{transform:translateY(-4px);box-shadow:0 15px 32px #411d1a18}.post{height:385px;min-height:0;border-radius:12px;box-shadow:0 18px 48px #0007;transition:transform .25s,box-shadow .25s}.post:hover{transform:translateY(-5px);box-shadow:0 25px 55px #0009}.post blockquote{transform:scale(1.04);transform-origin:top center}.post iframe{position:relative;top:-86px;filter:saturate(1.65) contrast(1.1) brightness(1.06)}
+    @media(max-width:760px){.post{height:345px}.post iframe{top:-70px}.promo-banner{min-height:94px;padding:15px 48px}.promo-slide{padding:12px 46px}.nav{gap:7px}.nav .social-head{padding:10px 12px;gap:5px;font-size:11px}.nav-label{font-size:10px}}@media(max-width:430px){.post{height:410px}.brand{font-size:18px;gap:7px}.brand-mark{width:33px;height:33px}.brand small{display:none}.nav .social-head{padding:9px 10px}.nav-label{font-size:9px}.promo-slide strong{font-size:16px}}@media(max-width:360px){.brand>span:nth-child(2),.nav-label{display:none}.nav .social-head{width:38px;height:38px;padding:0}.nav{gap:6px}}
+    footer{background:#12090c;padding:28px 0;color:#c5afb2;font-size:12px}.footer-row{display:flex;align-items:center;justify-content:space-between;gap:16px}.footer-brand{font:20px 'Playfair Display',serif;color:#fff}.footer-links{display:flex;gap:18px}.footer-links a:hover{color:#fff}
+    @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}header{height:72px}.nav>a:not(.nav-cta){display:none}.nav{gap:0}.nav-cta{padding:11px 13px}.brand{font-size:22px}.hero{min-height:580px}.hero-inner{padding:74px 0}.hero:after{font-size:370px;right:-80px;top:110px}.hero p{font-size:15px}.hero-note{gap:15px;flex-wrap:wrap;margin-top:35px}.intro{padding:62px 0}.intro-row{grid-template-columns:1fr;gap:28px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.post{min-height:310px}.post-link{height:310px;padding:15px}.post-link strong{font-size:18px}.contact-box{align-items:flex-start;flex-direction:column}.contact-actions{width:100%;flex-direction:row;min-width:0}.contact-actions .btn{flex:1;padding:14px 8px}.footer-row{flex-direction:column;text-align:center}.footer-links{flex-wrap:wrap;justify-content:center}}
+    @media(max-width:430px){.topline{font-size:9px;letter-spacing:.08em}.banner-msg{gap:6px}}
+    @media(max-width:430px){.grid{grid-template-columns:1fr}.post{min-height:400px}.post-link{height:400px}.hero h1{font-size:55px}.hero-actions .btn{width:100%}.mini-cards{gap:9px}.mini{padding:16px 13px}.mini strong{font-size:15px}}
+  </style>
+</head>
+<body>
+  <div class="topline" aria-label="Destaques do Jardim MEL"><div class="banner-msg active"><span class="spark">✦</span> Sobral — Ceará · Entregamos ou você pode retirar <span class="spark">✦</span></div><div class="banner-msg"><span class="spark">✿</span> Rosas do deserto e outras plantas <span class="spark">✿</span></div><div class="banner-msg"><span class="spark">♡</span> Cultivadas com carinho · Peça pelo WhatsApp ou Instagram <span class="spark">♡</span></div></div>
+  <header class="wrap">
+    <a class="brand" href="#inicio"><span class="brand-mark">✿</span><span>Jardim MEL<small>plantas com afeto</small></span></a>
+    <nav class="nav" aria-label="Navegação principal"><a href="#sobre">Nossa essência</a><a href="#colecao">Plantas</a><a href="#contato">Contato</a><a class="nav-cta glass-btn social-head" aria-label="Instagram Jardim MEL" href="https://www.instagram.com/jardimmelplantas/" target="_blank" rel="noopener"><span aria-hidden="true">◎</span><span class="nav-label">Instagram</span></a><a class="nav-cta glass-btn social-head" aria-label="WhatsApp Jardim MEL" href="https://wa.me/5588997493737?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Jardim%20MEL%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener"><span aria-hidden="true">◉</span><span class="nav-label">WhatsApp</span></a></nav>
+  </header>
+  <section class="promo-banner" aria-label="Banner rotativo do Jardim MEL">
+    <div class="promo-slide active"><span class="promo-kicker">Jardim MEL · Sobral, Ceará</span><strong>Rosas do deserto e outras plantas, cultivadas com carinho</strong></div>
+    <div class="promo-slide"><span class="promo-kicker">Um toque de natureza para sua casa</span><strong>Descubra flores únicas e encontre a sua favorita</strong></div>
+    <div class="promo-slide"><span class="promo-kicker">Pertinho de você</span><strong>Entregamos em Sobral ou você pode retirar</strong></div>
+    <button class="promo-arrow prev" type="button" aria-label="Banner anterior">‹</button><button class="promo-arrow next" type="button" aria-label="Próximo banner">›</button>
+    <div class="promo-dots" aria-label="Escolher banner"><button class="promo-dot active" type="button" aria-label="Banner 1"></button><button class="promo-dot" type="button" aria-label="Banner 2"></button><button class="promo-dot" type="button" aria-label="Banner 3"></button></div>
+  </section>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">Um jardim feito com carinho</div>
+      <h1>Flores que<br>contam <em>histórias.</em></h1>
+      <p>Rosas do deserto e outras plantas, cultivadas com carinho para deixar a sua casa ainda mais viva.</p>
+      <div class="hero-actions"><a class="btn" href="#colecao">✿ &nbsp;Conheça nossas plantas</a><a class="btn btn-outline glass-btn" href="https://www.instagram.com/jardimmelplantas/" target="_blank" rel="noopener">♡ &nbsp;Peça pelo direct</a></div>
+      <div class="hero-note"><span><b>✿</b> Cultivo cuidadoso</span><span><b>⌖</b> Sobral – CE</span><span><b>↗</b> Entrega ou retirada</span></div>
+    </div></div></section>
+    <section class="intro" id="sobre"><div class="wrap intro-row"><div><div class="eyebrow">Com carinho, da nossa casa para a sua</div><h2>Pequenos encantos.<br><em>Grandes flores.</em></h2><p>No Jardim MEL, cada planta é cultivada com atenção e carinho. Encontre a sua próxima rosa do deserto favorita e leve um pedacinho de natureza para casa.</p></div><div class="mini-cards"><div class="mini"><span>🌸</span><strong>Rosas do deserto</strong><small>Flores singulares, cheias de personalidade.</small></div><div class="mini"><span>🌿</span><strong>Outras plantas</strong><small>Um toque verde para todos os cantinhos.</small></div><div class="mini"><span>🪴</span><strong>Cultivadas com carinho</strong><small>Cuidado em cada etapa do cultivo.</small></div><div class="mini"><span>🛵</span><strong>Do jardim até você</strong><small>Entrega em Sobral ou retirada.</small></div></div></div></section>
+    <section class="gallery" id="colecao"><div class="wrap"><div class="section-head"><div class="eyebrow">Um olhar para o nosso jardim</div><h2>Do Jardim MEL, com amor</h2><p>Um pouquinho das plantas e flores que passam por aqui.</p></div>
+      <div class="grid" id="posts"></div><div class="gallery-foot">As publicações são exibidas diretamente do Instagram do Jardim MEL.</div>
+    </div></section>
+    <section class="contact" id="contato"><div class="wrap contact-box"><div><div class="contact-label">Sua nova plantinha está por aqui</div><h2>Vamos florescer<br>juntos?</h2><p>Faça seu pedido pelo Instagram ou fale com a gente pelo WhatsApp.<br>Estamos em Sobral – CE. Entregamos ou você pode retirar.</p></div><div class="contact-actions"><a class="btn glass-btn" href="https://www.instagram.com/jardimmelplantas/" target="_blank" rel="noopener">♡ &nbsp;Pedir pelo Instagram</a><a class="btn wa glass-btn" href="https://wa.me/5588997493737?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Jardim%20MEL%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">◉ &nbsp;Pedir pelo WhatsApp</a></div></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="footer-brand" href="#inicio">✿ Jardim MEL</a><span>Rosas do deserto e outras plantas · Sobral – CE</span><div class="footer-links"><a href="https://www.instagram.com/jardimmelplantas/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5588997493737?text=Ol%C3%A1%2C%20vim%20pelo%20site%20do%20Jardim%20MEL%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener">WhatsApp</a></div></div></footer>
+  <script async src="https://www.instagram.com/embed.js"></script>
+  <script>
+    const posts = [
+      ['DgIflcRhnLu','p','A inconfundível TH7'],
+      ['DgId8WMh7iN','p','Do nosso jardim'],
+      ['DgDAcutB6O-','p','Flores com carinho'],
+      ['DgIdlBqhwSz','reel','Um momento no jardim'],
+      ['Df-0PZwljEu','p','Rosas do deserto'],
+      ['DgATuFrFt7N','p','Cultivadas com amor'],
+      ['DgYMBoABhB0','p','Mais do Jardim MEL']
+    ];
+    const grid = document.getElementById('posts');
+    posts.forEach(([id,type,label]) => {
+      const card = document.createElement('article'); card.className = 'post';
+      const quote = document.createElement('blockquote'); quote.className = 'instagram-media';
+      quote.dataset.instgrmPermalink = `https://www.instagram.com/${type}/${id}/?utm_source=ig_embed&utm_campaign=loading`;
+      quote.dataset.instgrmVersion = '14';
+      quote.innerHTML = `<a href="https://www.instagram.com/${type}/${id}/" target="_blank" rel="noopener">${label} — veja a publicação original no Instagram</a>`;
+      card.appendChild(quote); grid.appendChild(card);
+    });
+    window.addEventListener('load', () => { if (window.instgrm) window.instgrm.Embeds.process(); });
+    const bannerMessages = [...document.querySelectorAll('.banner-msg')];
+    let activeBanner = 0;
+    window.setInterval(() => {
+      bannerMessages[activeBanner].classList.remove('active');
+      activeBanner = (activeBanner + 1) % bannerMessages.length;
+      bannerMessages[activeBanner].classList.add('active');
+    }, 3800);
+    const promoSlides = [...document.querySelectorAll('.promo-slide')];
+    const promoDots = [...document.querySelectorAll('.promo-dot')];
+    let activePromo = 0;
+    function showPromo(index) {
+      promoSlides[activePromo].classList.remove('active'); promoDots[activePromo].classList.remove('active');
+      activePromo = (index + promoSlides.length) % promoSlides.length;
+      promoSlides[activePromo].classList.add('active'); promoDots[activePromo].classList.add('active');
+    }
+    window.setInterval(() => showPromo(activePromo + 1), 4800);
+    document.querySelector('.promo-arrow.prev').addEventListener('click', () => showPromo(activePromo - 1));
+    document.querySelector('.promo-arrow.next').addEventListener('click', () => showPromo(activePromo + 1));
+    promoDots.forEach((dot, index) => dot.addEventListener('click', () => showPromo(index)));
+  </script>
+</body>
+</html>
